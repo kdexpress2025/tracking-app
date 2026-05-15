@@ -242,7 +242,7 @@ function AdminPage({ shipments, setShipments, onLogout }) {
       <div className="admin-wrap">
         <div className="admin-header">
           <div>
-            <div className="pill"><Ship size={16} /> Logistics Admin Panel</div>
+            <div className="pill"><Ship size={16} /> KD Express Logistics Admin Panel</div>
             <h1>Shipping Tracking Admin</h1>
             <p>Edit vessel details, shipment status, ETD, and ETA.</p>
           </div>
